@@ -1,0 +1,66 @@
+# ============================================================
+# Unity (2021.3) – gitignore la rădăcina repo-ului.
+# Pattern-urile nu sunt ancorate cu "/" ca să prindă proiectul
+# din subfolderul "TA - test/".
+# ============================================================
+
+# --- Foldere generate de Unity (se regenerează la deschidere) ---
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Mm]emoryCaptures/
+**/[Rr]ecordings/
+
+# --- Build-uri ---
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Bb]uild[Ss]ettings/BuildCache/
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# --- Fișiere generate de IDE-uri (Visual Studio / Rider / VS Code) ---
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+ExportedObj/
+.consulo/
+
+# --- Fișiere .meta orfane pentru folderele ignorate ---
+**/[Aa]ssets/AssetStoreTools*
+**/[Aa]ssets/StreamingAssets/aa.meta
+**/[Aa]ssets/StreamingAssets/aa/*
+
+# --- Plugin-uri / pachete generate ---
+**/[Aa]ssets/Plugins/Editor/JetBrains*
+**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+# --- Crash reports / debug ---
+sysinfo.txt
+crashlytics-build.properties
+mono_crash.*
+
+# --- Gradle (Android) ---
+.gradle/
+
+# --- Sistem de operare ---
+.DS_Store
+Thumbs.db
+Desktop.ini
