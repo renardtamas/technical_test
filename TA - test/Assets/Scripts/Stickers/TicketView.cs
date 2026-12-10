@@ -7,13 +7,16 @@ using UnityEngine.EventSystems;
 public class TicketView : MonoBehaviour, IPointerClickHandler
 {
     /// <summary>Called when the ticket is tapped (not when the scroll is dragged).</summary>
-    public Action<StickerData> Clicked;
+    public Action<TicketView> Clicked;
 
     [SerializeField] TMP_Text _nameText;
     [Tooltip("SP_Crown_1, SP_Crown_2... in order.")]
     [SerializeField] GameObject[] _crowns;
+    [Tooltip("SP_Ticket: its size and position are used when the ticket flies into Popup_Confirmation.")]
+    [SerializeField] RectTransform _body;
 
     public StickerData Data { get; private set; }
+    public RectTransform Body => _body != null ? _body : (RectTransform)transform;
 
     public void Setup(StickerData data)
     {
@@ -30,7 +33,7 @@ public class TicketView : MonoBehaviour, IPointerClickHandler
     public void OnPointerClick(PointerEventData eventData)
     {
         if (Clicked != null)
-            Clicked(Data);
+            Clicked(this);
         else if (transform.parent != null)
             // Nobody listens (e.g. the ticket shown in Popup_Confirmation): pass the tap to the parents.
             ExecuteEvents.ExecuteHierarchy(transform.parent.gameObject, eventData, ExecuteEvents.pointerClickHandler);

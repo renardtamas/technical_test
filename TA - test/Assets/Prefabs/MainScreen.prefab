@@ -658,7 +658,7 @@ GameObject:
   - component: {fileID: 7949180462718796055}
   - component: {fileID: 4999206801114086465}
   m_Layer: 5
-  m_Name: Popup
+  m_Name: MainScreen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

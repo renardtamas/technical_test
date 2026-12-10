@@ -12,7 +12,7 @@ public class TicketSetView : MonoBehaviour
     [Tooltip("Scroll View/Viewport/Content of this set.")]
     [SerializeField] RectTransform _ticketContent;
 
-    public void Setup(StickerSetData data, TicketView ticketPrefab, Action<StickerData> onTicketClicked)
+    public void Setup(StickerSetData data, TicketView ticketPrefab, Action<TicketView> onTicketClicked)
     {
         _numberText.text = $"{data.Collected}/{data.Total}";
 
