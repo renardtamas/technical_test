@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SA_UI
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 2
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 50
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 1
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: dc8c954f8305a404bb04428cfe51237e, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 684854208f372fc4abe70a29cd0590c4, type: 3}
+  - {fileID: 21300000, guid: 1f1750d0121d78f4f976a45d3948c60e, type: 3}
+  - {fileID: 21300000, guid: bb8878e0cd7838345b2cf7f97bab0933, type: 3}
+  - {fileID: 21300000, guid: 1e49dc91e677d8b42beb969a49398f9e, type: 3}
+  - {fileID: 21300000, guid: caa84e3272be6ca4cb2ec60e207e964e, type: 3}
+  - {fileID: 21300000, guid: 0af2ec344f471a8488f9097d81805a5d, type: 3}
+  - {fileID: 21300000, guid: 42dc7274708c3464daa014ddb42bcd97, type: 3}
+  - {fileID: 21300000, guid: e9b6905504c7f284f9a7e2876cbfa179, type: 3}
+  - {fileID: 21300000, guid: b29a8368a4ea1c444b19fe5c7a782310, type: 3}
+  - {fileID: 21300000, guid: 5f623d2a622dd4843bcc7bd8d4e1ff7f, type: 3}
+  - {fileID: 21300000, guid: f141026ae4c3ce244ab8542c8e4f83a5, type: 3}
+  - {fileID: 21300000, guid: be27f62d83b45bd4ab6ccef2f8448db5, type: 3}
+  - {fileID: 21300000, guid: 8739036d24f55564fbaf7b17cc816d98, type: 3}
+  - {fileID: 21300000, guid: 43595cafb5201fd4a9691c65c207efc3, type: 3}
+  - {fileID: 21300000, guid: b114aebf10daf794ba8170d410385c05, type: 3}
+  - {fileID: 21300000, guid: dc01f7ffc09c67d4182de00180338299, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - SP_Checkmark
+  - SP_Ticket_Divider
+  - SP_Checkmark_Box
+  - SP_Button_Green
+  - SP_Ticket_Crown
+  - SP_Ticket_Crown_Confirmation
+  - SP_Popup_Title
+  - SP_Icon_Space
+  - SP_Popup_Color_Frame
+  - SP_Ticket_Divider_Confirmation
+  - SP_Popup_Frame_In
+  - SP_Ticket_Main
+  - SP_Popup_Frame_Out
+  - SP_Popup_Ticket_Banner
+  - SP_IconRoll
+  - SP_Button_Red
+  m_RenderDataMap: {}
+  m_Tag: SA_UI
+  m_IsVariant: 0
